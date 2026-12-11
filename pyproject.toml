@@ -1,0 +1,11 @@
+[project]
+name = "shop-tz-bug"
+version = "0.1.0"
+description = "A time-zone-dependent order week bug for Corroborate witnesses"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = []
+
+[tool.ruff]
+target-version = "py310"

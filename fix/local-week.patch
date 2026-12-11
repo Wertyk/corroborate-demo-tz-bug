@@ -1,0 +1,12 @@
+--- a/shop/week.py
++++ b/shop/week.py
+@@ -1,6 +1,6 @@
+-from datetime import datetime, timezone
++from datetime import datetime
+ 
+ 
+ def order_week(ts: float) -> int:
+-    """Return the order's ISO week in the shop's local calendar."""
+-    return datetime.fromtimestamp(ts, tz=timezone.utc).isocalendar().week
++    """Return the order's ISO week using the shop's local time zone."""
++    return datetime.fromtimestamp(ts).astimezone().isocalendar().week
